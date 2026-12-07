@@ -56,7 +56,7 @@
   
             <circle cx='450' cy='300' r='200' fill='none' stroke='#A177FF' stroke-width='54'
                     stroke-linecap='round'
-                    stroke-dasharray='822.653 1256.637'
+                    stroke-dasharray='893.202 1256.637'
                     stroke-dashoffset='0.000'
                     opacity='0.3' filter='url(#glow)' />
 
@@ -64,38 +64,38 @@
   
         <circle cx='450' cy='300' r='200' fill='none' stroke='#A177FF' stroke-width='50'
                 stroke-linecap='round'
-                stroke-dasharray='822.653 1256.637'
+                stroke-dasharray='893.202 1256.637'
                 stroke-dashoffset='0.000'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#3B82F6' stroke-width='50'
                 stroke-linecap='round'
-                stroke-dasharray='282.747 1256.637'
-                stroke-dashoffset='-828.936'
+                stroke-dasharray='230.111 1256.637'
+                stroke-dashoffset='-899.486'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#10B981' stroke-width='50'
                 stroke-linecap='round'
-                stroke-dasharray='92.869 1256.637'
-                stroke-dashoffset='-1117.966'
+                stroke-dasharray='74.812 1256.637'
+                stroke-dashoffset='-1135.880'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#F59E0B' stroke-width='50'
                 stroke-linecap='round'
-                stroke-dasharray='16.496 1256.637'
-                stroke-dashoffset='-1217.118'
+                stroke-dasharray='17.522 1256.637'
+                stroke-dashoffset='-1216.975'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#EF4444' stroke-width='50'
                 stroke-linecap='round'
                 stroke-dasharray='0.000 1256.637'
-                stroke-dashoffset='-1239.897'
+                stroke-dashoffset='-1240.780'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#EC4899' stroke-width='50'
                 stroke-linecap='round'
                 stroke-dasharray='0.000 1256.637'
-                stroke-dashoffset='-1244.359'
+                stroke-dashoffset='-1244.429'
                 opacity='0.9' />
         <circle cx='450' cy='300' r='200' fill='none' stroke='#8B5CF6' stroke-width='50'
                 stroke-linecap='round'
-                stroke-dasharray='1.696 1256.637'
-                stroke-dashoffset='-1248.658'
+                stroke-dasharray='2.408 1256.637'
+                stroke-dashoffset='-1247.946'
                 opacity='0.9' />
 
   <!-- Внутренний круг с градиентом -->
@@ -117,7 +117,7 @@
     <text x='0' y='35' text-anchor='middle' font-size='16' font-weight='400'
           font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
           fill='#8B949E' opacity='0.6'>
-      10 languages tracked
+      11 languages tracked
     </text>
   </g>
 
@@ -149,17 +149,17 @@
           <!-- Размер -->
           <text x='280' y='32' font-size='14' font-weight='400' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#8B949E' opacity='0.8'>404 KB</text>
+                fill='#8B949E' opacity='0.8'>536 KB</text>
           
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>66.0%</text>
+                fill='#A177FF'>71.6%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='321.907332680462' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='349.3045126464461' height='3' 
                 fill='#A177FF' opacity='0.8' />
         </g>
         
@@ -187,12 +187,12 @@
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>23.0%</text>
+                fill='#A177FF'>18.8%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='112.24154111653753' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='91.80075112936827' height='3' 
                 fill='#3B82F6' opacity='0.8' />
         </g>
         
@@ -220,12 +220,12 @@
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>7.9%</text>
+                fill='#A177FF'>6.5%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='38.5045631876282' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='31.492331514429694' height='3' 
                 fill='#10B981' opacity='0.8' />
         </g>
         
@@ -248,17 +248,17 @@
           <!-- Размер -->
           <text x='280' y='32' font-size='14' font-weight='400' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#8B949E' opacity='0.8'>11 KB</text>
+                fill='#8B949E' opacity='0.8'>14 KB</text>
           
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>1.8%</text>
+                fill='#A177FF'>1.9%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='8.84585325707286' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='9.244625798515221' height='3' 
                 fill='#F59E0B' opacity='0.8' />
         </g>
         
@@ -286,12 +286,12 @@
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>0.4%</text>
+                fill='#A177FF'>0.3%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='1.7325885921904256' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='1.4170594289694867' height='3' 
                 fill='#EF4444' opacity='0.8' />
         </g>
         
@@ -324,7 +324,7 @@
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='1.6695429156551946' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='1.3654952718506508' height='3' 
                 fill='#EC4899' opacity='0.8' />
         </g>
         
@@ -347,17 +347,17 @@
           <!-- Размер -->
           <text x='280' y='32' font-size='14' font-weight='400' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#8B949E' opacity='0.8'>4 KB</text>
+                fill='#8B949E' opacity='0.8'>5 KB</text>
           
           <!-- Процент -->
           <text x='495' y='32' text-anchor='end' font-size='20' font-weight='700' 
                 font-family='Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif' 
-                fill='#A177FF'>0.6%</text>
+                fill='#A177FF'>0.7%</text>
           
           <!-- Прогресс бар -->
           <rect x='16' y='42' rx='2' ry='2' width='488' height='3' 
                 fill='#30363D' opacity='0.3' />
-          <rect x='16' y='42' rx='2' ry='2' width='3.098578250453767' height='3' 
+          <rect x='16' y='42' rx='2' ry='2' width='3.375224210420583' height='3' 
                 fill='#8B5CF6' opacity='0.8' />
         </g>
         
